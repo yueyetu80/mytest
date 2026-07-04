@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "无线蓝牙耳机",
+    "price": 299,
+    "image": "https://picsum.photos/seed/earbuds/300/300",
+    "description": "高品质音效，超长续航，舒适佩戴"
+  },
+  {
+    "id": 2,
+    "name": "机械键盘",
+    "price": 459,
+    "image": "https://picsum.photos/seed/keyboard/300/300",
+    "description": "RGB背光，青轴手感，全键无冲"
+  },
+  {
+    "id": 3,
+    "name": "游戏鼠标",
+    "price": 199,
+    "image": "https://picsum.photos/seed/mouse/300/300",
+    "description": "16000DPI，人体工学设计，可编程按键"
+  },
+  {
+    "id": 4,
+    "name": "便携显示器",
+    "price": 899,
+    "image": "https://picsum.photos/seed/monitor/300/300",
+    "description": "15.6英寸，1080P分辨率，Type-C接口"
+  },
+  {
+    "id": 5,
+    "name": "无线充电宝",
+    "price": 159,
+    "image": "https://picsum.photos/seed/powerbank/300/300",
+    "description": "10000mAh，支持无线充电，轻薄便携"
+  },
+  {
+    "id": 6,
+    "name": "智能手表",
+    "price": 699,
+    "image": "https://picsum.photos/seed/watch/300/300",
+    "description": "心率监测，运动追踪，消息通知"
+  }
+]

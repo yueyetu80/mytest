@@ -1,1 +1,2 @@
-sqldemo/node_modules
+/sqldemo/node_modules
+/sqldemo/frontend/node_modules

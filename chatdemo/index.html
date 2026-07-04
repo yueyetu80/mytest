@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坦克大战</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score-panel">
+                <span class="label">得分:</span>
+                <span class="value" id="score">0</span>
+            </div>
+            <div class="level-panel">
+                <span class="label">关卡:</span>
+                <span class="value" id="level">1</span>
+            </div>
+            <div class="lives-panel">
+                <span class="label">生命:</span>
+                <span class="value" id="lives">3</span>
+            </div>
+            <div class="enemies-panel">
+                <span class="label">敌人:</span>
+                <span class="value" id="enemies">0</span>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+        
+        <div class="game-controls">
+            <button id="startBtn" class="control-btn">开始游戏</button>
+            <button id="pauseBtn" class="control-btn">暂停游戏</button>
+            <button id="restartBtn" class="control-btn">重新开始</button>
+        </div>
+        
+        <div class="mobile-controls" id="mobileControls">
+            <div class="control-row">
+                <button class="dir-btn" id="upBtn">↑</button>
+            </div>
+            <div class="control-row">
+                <button class="dir-btn" id="leftBtn">←</button>
+                <button class="dir-btn" id="fireBtn">⚡</button>
+                <button class="dir-btn" id="rightBtn">→</button>
+            </div>
+            <div class="control-row">
+                <button class="dir-btn" id="downBtn">↓</button>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p>操作说明：使用方向键控制坦克移动，空格键发射炮弹</p>
+            <p>手机用户：使用屏幕下方的方向按钮控制</p>
+        </div>
+        
+        <div class="game-overlay" id="gameOverlay">
+            <div class="overlay-content">
+                <h2 id="overlayTitle">坦克大战</h2>
+                <p id="overlayText">点击开始游戏按钮开始战斗！</p>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="main.js"></script>
+</body>
+</html>
